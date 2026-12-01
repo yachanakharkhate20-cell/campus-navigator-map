@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes routeDash {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+.route-animated {
+  stroke-dasharray: 14 14;
+  animation: routeDash 0.85s linear infinite;
+}

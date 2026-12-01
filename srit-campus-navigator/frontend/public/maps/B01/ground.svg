@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1194" viewBox="0 0 1600 1194">
+  <image href="/maps/B01/ground-floor.jpg" x="0" y="0" width="1600" height="1194"/>
+  <rect x="28" y="147" width="50" height="74" fill="#fdfdfd" style="pointer-events:none"/>
+  <rect x="88" y="129" width="85" height="100" fill="#e8867d" style="pointer-events:none"/>
+  <text x="130.5" y="173.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800" fill="#1e293b" style="pointer-events:none">BOYS'</text>
+  <text x="130.5" y="193.0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#1e293b" style="pointer-events:none">WASHROOM</text>
+  <rect x="186" y="132" width="114" height="86" fill="#e6edf4" style="pointer-events:none"/>
+  <text x="243" y="172" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800" fill="#0f172a" style="pointer-events:none">BME</text>
+  <text x="243" y="198" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800" fill="#0f172a" style="pointer-events:none">LAB</text>
+  <rect x="174" y="666" width="114" height="106" fill="#e4edf3" style="pointer-events:none"/>
+  <text x="231" y="714" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800" fill="#0f172a" style="pointer-events:none">BEEE</text>
+  <text x="231" y="740" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700" fill="#1e293b" style="pointer-events:none">LAB</text>
+  <rect x="866" y="42" width="138" height="70" fill="#f1ac5c" style="pointer-events:none"/>
+  <text x="935" y="84" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18.5" font-weight="800" fill="#0f172a" style="pointer-events:none">AUDITORIUM</text>
+  <rect x="772" y="1118" width="110" height="54" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5" style="pointer-events:none"/>
+  <text x="827" y="1142" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800" fill="#0f172a" style="pointer-events:none">MAIN</text>
+  <text x="827" y="1162" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800" fill="#0369a1" style="pointer-events:none">ENTRANCE</text>
+  <rect x="752" y="42" width="86" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5" style="pointer-events:none"/>
+  <text x="795" y="66" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800" fill="#14532d" style="pointer-events:none">EXIT</text>
+  <rect x="4" y="4" width="1592" height="1186" rx="8" fill="none" stroke="#0f172a" stroke-width="8"/>
+</svg>

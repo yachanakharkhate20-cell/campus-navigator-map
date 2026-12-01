@@ -1,0 +1,41 @@
+{
+  "campus": "Shri Ram Institute of Technology, Jabalpur, Madhya Pradesh",
+  "source_drawing_title": "Detailed Campus Floor Plan - Phase 1",
+  "floor": "Ground Floor (confirmed by user)",
+  "drawing_status": "schematic reconstruction, not to scale; room positions and names transcribed from supplied plan",
+  "video_review": {
+    "videos_received": 9,
+    "observed_features": [
+      "building exterior",
+      "long indoor corridors",
+      "staircases",
+      "doorways",
+      "room entrances"
+    ],
+    "limitation": "The videos show circulation spaces and doors, but the sampled footage does not reliably establish every room label or exact measured geometry."
+  },
+  "features_transcribed": [
+    "Entrance to Central Pavilion",
+    "Central Pavilion",
+    "Main Entrance / Exit",
+    "Seminar Hall",
+    "Administration Office",
+    "Account Office",
+    "Principal Office",
+    "Boys' Washrooms",
+    "Girls' Washroom",
+    "Chemistry Lab",
+    "BME Lab",
+    "Workshop",
+    "Inner Garden (West)",
+    "Inner Garden (East)",
+    "Multiple numbered rooms",
+    "Staircases"
+  ],
+  "accuracy_notes": [
+    "This is a clean schematic redraw, not a survey-grade architectural drawing.",
+    "Not to scale: no verified dimensions or scale were supplied.",
+    "Several room labels are faint or ambiguous in the source image and should be checked against door signage.",
+    "Do not use for emergency egress or construction purposes."
+  ]
+}
